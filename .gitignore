@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+
+# Environment Variables
+.env
+
+# Streamlit cache
+.streamlit/
+
+# Uploaded PDFs
+data/uploads/*
+
+# FAISS Vector Store
+retrieval/vector_store/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
